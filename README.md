@@ -1,1 +1,1 @@
-# dev.com-projeto-1
+# curso.dev-projeto-1
